@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<BCPFORMAT xmlns="http://schemas.microsoft.com/sqlserver/2004/bulkload/format" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <RECORD>
+    <FIELD ID="1"  xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="20"/>
+    <FIELD ID="2"  xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="20"/>
+    <FIELD ID="3"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="100" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="4"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="100" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="5"  xsi:type="CharTerm" TERMINATOR="&quot;," MAX_LENGTH="20" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="6"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="100" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="7"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="50" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="8"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="200" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="9"  xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="50" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="10" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="200" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="11" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="50" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="12" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="100" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="13" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="50" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="14" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="200" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="15" xsi:type="CharTerm" TERMINATOR="&quot;,&quot;" MAX_LENGTH="50" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="16" xsi:type="CharTerm" TERMINATOR="&quot;," MAX_LENGTH="100" COLLATION="Modern_Spanish_CI_AS"/>
+    <FIELD ID="17" xsi:type="CharTerm" TERMINATOR="\r\n" MAX_LENGTH="20"/>
+  </RECORD>
+  <ROW>
+    <COLUMN SOURCE="1"  NAME="anio" xsi:type="SQLINT"/>
+    <COLUMN SOURCE="2"  NAME="mes" xsi:type="SQLINT"/>
+    <COLUMN SOURCE="3"  NAME="region" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="4"  NAME="provincia" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="5"  NAME="ubigeo_distrito" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="6"  NAME="distrito" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="7"  NAME="cod_unidad_ejecutora" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="8"  NAME="desc_unidad_ejecutora" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="9"  NAME="cod_ipress" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="10" NAME="ipress" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="11" NAME="nivel_eess" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="12" NAME="plan_seguro" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="13" NAME="cod_servicio" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="14" NAME="desc_servicio" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="15" NAME="sexo" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="16" NAME="grupo_edad" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="17" NAME="atenciones" xsi:type="SQLINT"/>
+  </ROW>
+</BCPFORMAT>
